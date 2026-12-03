@@ -59,6 +59,19 @@ const cards: {
       </svg>
     ),
   },
+  {
+    title: "Desktop Development",
+    description:
+      "Native-feeling desktop apps for macOS, Windows, and Linux, built from a single typed codebase.",
+    tags: ["Electron", "TypeScript", "Node.js", "Cross-platform"],
+    accent: "amber",
+    icon: (
+      <svg {...iconProps}>
+        <rect x="2" y="3" width="20" height="14" rx="2" />
+        <path d="M8 21h8M12 17v4" />
+      </svg>
+    ),
+  },
 ];
 
 export default function Home() {
@@ -96,7 +109,7 @@ export default function Home() {
           </p>
         </section>
 
-        <section aria-label="Focus areas" className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <section aria-label="Focus areas" className="mt-12 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
           {cards.map(({ title, ...card }) => (
             <DashboardCard key={title} title={title} {...card} />
           ))}

@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-export type CardAccent = "indigo" | "emerald" | "fuchsia";
+export type CardAccent = "indigo" | "emerald" | "fuchsia" | "amber";
 
 // Full class names are listed so Tailwind can find them at build time.
 const accents: Record<CardAccent, { icon: string; bar: string; tag: string }> = {
@@ -18,6 +18,11 @@ const accents: Record<CardAccent, { icon: string; bar: string; tag: string }> = 
     icon: "bg-fuchsia-100 text-fuchsia-600 dark:bg-fuchsia-500/15 dark:text-fuchsia-300",
     bar: "from-fuchsia-500 to-violet-500",
     tag: "bg-fuchsia-50 text-fuchsia-700 dark:bg-fuchsia-500/10 dark:text-fuchsia-300",
+  },
+  amber: {
+    icon: "bg-amber-100 text-amber-600 dark:bg-amber-500/15 dark:text-amber-300",
+    bar: "from-amber-500 to-orange-500",
+    tag: "bg-amber-50 text-amber-700 dark:bg-amber-500/10 dark:text-amber-300",
   },
 };
 
